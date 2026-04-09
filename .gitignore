@@ -4,3 +4,11 @@ coverage/
 .contextmold.json
 *.tsbuildinfo
 .DS_Store
+
+# Generated output from `npx context-mold init` — this repo is the tool itself,
+# not a target project, so docs/ should not be committed here.
+docs/
+
+# User-specific / one-time files
+.claude/
+BOOTSTRAP-PROMPT.md
