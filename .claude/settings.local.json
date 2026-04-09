@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(npm test:*)",
+      "Bash(node dist/cli.js --version)",
+      "Bash(node dist/cli.js init --help)",
+      "Bash(node \"e:/git-project/context-mold/dist/cli.js\" init)",
+      "Read(//tmp/**)",
+      "Bash(rm -rf docs CLAUDE.md AGENTS.md .cursor .contextmold.json)",
+      "Bash(printf 'SmokeApp\\\\n\\\\n1\\\\n2\\\\n4\\\\n1\\\\ny\\\\n')",
+      "Bash(echo \"EXIT: $?\")",
+      "Bash(node dist/cli.js doctor)",
+      "Bash(node dist/cli.js status)"
+    ]
+  }
+}
